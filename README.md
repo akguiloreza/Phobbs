@@ -1,5 +1,5 @@
 [Readme.txt](https://github.com/user-attachments/files/37043095/Readme.txt)
-PHOBBS    /    CLUB SERIES 0.4.0    /    WINDOWS x64
+PHOBBS    /    CLUB SERIES 0.5.1    /    WINDOWS x64
 
 Extract the folder, then run PHOBBS.exe with PHOBBS.pck beside it.
 Pick Drive Mini-Z to use the current car and track. Esc pauses the run.
@@ -81,4 +81,4 @@ THE BOWL     /     FREE CRAWL
 NB4+ uses the wheel and trigger with the same F7/F8 direction settings as Mini-Z. Release the trigger to arm or drag brake. Keyboard R flips, V opens the map and C toggles the shell. Xbox uses the same triggers and stick to drive. Use the right stick for the camera,
 LB to flip, Y for the map, and RB to remove the shell. Controls appear on screen.
 The earlier standalone crawler game remains separate.
-
+F11 toggles native fullscreen. Controls & display includes window sizes that fit your desktop. For an older host select Copy for older host.
